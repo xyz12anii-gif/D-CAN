@@ -1,0 +1,70 @@
+body{
+  margin:0;
+  font-family:Georgia, serif;
+  background:#050302;
+  color:#f5e6c8;
+}
+
+/* HERO */
+header.ancient{
+  padding:100px 20px;
+  text-align:center;
+  background:linear-gradient(180deg,#3c280f,#0a0502);
+}
+
+.ancient-logo{
+  font-size:3.5rem;
+  letter-spacing:6px;
+  color:#f5e6c8;
+  text-shadow:0 0 15px #c9a227;
+}
+
+.subtext{
+  font-size:0.9rem;
+  color:#e7d3a3;
+}
+
+.btn{
+  display:inline-block;
+  margin:10px;
+  padding:12px 20px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.ancient-btn{
+  background:linear-gradient(135deg,#c9a227,#8a6a1f);
+  color:#1a1205;
+}
+
+section{
+  padding:60px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.card{
+  background:#140c04;
+  padding:20px;
+  border-radius:16px;
+}
+
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:6px;
+  border:none;
+}
+
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:#000;
+  padding:14px 18px;
+  border-radius:50px;
+  font-weight:bold;
+}
